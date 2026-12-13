@@ -1,0 +1,5 @@
+docker-compose.yml
+nginx.conf
+*.mp4
+*.incomplete-backup.html
+.DS_Store

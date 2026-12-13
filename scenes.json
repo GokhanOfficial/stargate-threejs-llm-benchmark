@@ -1,0 +1,199 @@
+{
+  "title": "Three.js AI Showcase",
+  "subtitle": "LLM ajanları tarafından üretilen 3D sinematik sahneler, model kıyaslamaları ve maliyet/süre kayıtları",
+  "updatedAt": "2026-12-12T19:01:30Z",
+  "scenes": [
+    {
+      "id": "stargate-ship-wars",
+      "title": "Stargate Orbital Space Battle",
+      "path": "/stargate-ship-wars/",
+      "status": "ready",
+      "provider": "pi",
+      "model": "experientiallabs/gpt-6.3-astra:free",
+      "effort": "default",
+      "durationMinutes": 4.04,
+      "tokens": {
+        "input": 104329,
+        "cacheRead": 400614,
+        "cacheWrite": 38250,
+        "output": 10427,
+        "total": 553620
+      },
+      "costUsd": 1.88,
+      "sceneLengthSec": 48,
+      "shots": 6,
+      "createdAt": "2026-12-12",
+      "notes": "Tek dosya Three.js, 6 sinematik çekim, prosedürel Web Audio ses, Live Wallpaper modu (H)."
+    },
+    {
+      "id": "stargate-ship-wars-codex",
+      "title": "Stargate Orbital Space Battle (Extended 3-Act)",
+      "path": "/stargate-ship-wars-codex/",
+      "status": "ready",
+      "provider": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "durationMinutes": 19.39,
+      "tokens": {
+        "input": 97537,
+        "cacheRead": 6104960,
+        "output": 41098,
+        "total": 6243595
+      },
+      "costUsd": 7.31,
+      "sceneLengthSec": 90,
+      "shots": 9,
+      "createdAt": "2026-12-12",
+      "notes": "90 sn, 9 sinematik çekim, 11 büyük gemi, 128 avcı, prosedürel Dünya, Web Audio ses, ?wallpaper modu. Headless Chromium'da sıfır hata."
+    },
+    {
+      "id": "stargate-ship-wars-claude",
+      "title": "Stargate Orbital Space Battle (Claude Opus 5.5)",
+      "path": "/stargate-ship-wars-claude/",
+      "status": "ready",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
+      "effort": "xhigh",
+      "durationMinutes": 89.43,
+      "tokens": {
+        "input": 258,
+        "cacheWrite": 592108,
+        "cacheRead": 22299883,
+        "output": 409024,
+        "total": 23301273
+      },
+      "costUsd": 20.06,
+      "sceneLengthSec": 90,
+      "shots": 9,
+      "createdAt": "2026-12-12",
+      "notes": "180 KB tek dosya, 90 sn / 9 çekim, 25 timestamp'te headless Chromium görsel doğrulama, white-out/bloom düzeltmeleri, M/Space/C/1-9/H/L/F kontrolleri."
+    },
+    {
+      "id": "stargate-ship-wars-claude-fixed",
+      "title": "Stargate Orbital Space Battle (Claude Opus 5.5 — Fixed)",
+      "path": "/stargate-ship-wars-claude-fixed/",
+      "status": "ready",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
+      "effort": "xhigh",
+      "durationMinutes": 145.89,
+      "tokens": {
+        "input": 460,
+        "cacheWrite": 1156797,
+        "cacheRead": 43958876,
+        "output": 637549,
+        "total": 45753682
+      },
+      "costUsd": 36.11,
+      "sceneLengthSec": 90,
+      "shots": 9,
+      "createdAt": "2026-12-12",
+      "notes": "Kümülatif toplam (Orijinal $20.06 + Fix $16.05). Shared scratch vector aliasing (~220k→0), ekran-düzlemi ışın genişletme, Shot 4 avcı/kamera kilidi (jerk 4.59→0.23) ve Shot 9 patlama sonrası temiz geri çekilme."
+    },
+    {
+      "id": "stargate-ship-wars-deepseek",
+      "title": "Stargate Orbital Space Battle (DeepSeek V4.1 Flash)",
+      "path": "/stargate-ship-wars-deepseek/",
+      "status": "ready",
+      "provider": "mistral_vibe",
+      "model": "deepseek-v4-1-flash-1017",
+      "effort": "max",
+      "durationMinutes": 123.18,
+      "tokens": {
+        "input": 1867133,
+        "cacheRead": 29535872,
+        "output": 268604,
+        "total": 31671609
+      },
+      "costUsd": 1.06,
+      "sceneLengthSec": 90,
+      "shots": 9,
+      "createdAt": "2026-12-12",
+      "notes": "159 KB tek dosya, 90 sn / 9 çekim, 9 büyük gemi, 80 instanced avcı, 20+ headless Chromium görsel doğrulama, strict isolation, sıfır konsol/uyarı hatası. ?t=, ?shot=, ?ui=0 destekli."
+    },
+    {
+      "id": "stargate-ship-wars-glm",
+      "title": "Stargate Orbital Space Battle (GLM-5.4)",
+      "path": "/stargate-ship-wars-glm/",
+      "status": "ready",
+      "provider": "pi",
+      "model": "ustagpt/glm-5.4",
+      "effort": "xhigh",
+      "durationMinutes": 354.23,
+      "tokens": {
+        "input": 3300426,
+        "cacheRead": 32198016,
+        "output": 378515,
+        "total": 35876957
+      },
+      "costUsd": 15.3,
+      "sceneLengthSec": 90,
+      "shots": 9,
+      "createdAt": "2026-12-13",
+      "notes": "148 KB tek dosya, 90 sn / 9 çekim, 92 sn tam döngü & headless Chromium sıfır hata, strict isolation. Resmi fiyat $15.30 ($1.40/$0.28/$4.40); UstaGPT cache-free $6.29. ?t=, ?shot=, ?ui=0, ?q=low destekli."
+    },
+    {
+      "id": "stargate-ship-wars-glm-fixed",
+      "title": "Stargate Orbital Space Battle (GLM-5.4 — Fixed by GLM 5.3 Flash)",
+      "path": "/stargate-ship-wars-glm-fixed/",
+      "status": "ready",
+      "provider": "mistral_vibe",
+      "model": "zai-glm-5-3-flash",
+      "effort": "max",
+      "durationMinutes": 432.49,
+      "tokens": {
+        "input": 4674434,
+        "cacheRead": 52422528,
+        "output": 511493,
+        "total": 57608455
+      },
+      "costUsd": 16.49,
+      "sceneLengthSec": 90,
+      "shots": 9,
+      "createdAt": "2026-12-13",
+      "notes": "Kümülatif toplam (Orijinal GLM-5.4 $15.30 + GLM 5.3 Flash Fix $1.19). 8x pow(negatif,2.0) -> exp(-x*x), normalize/atan/JS NaN guard'ları ve bloom öncesi NaN/Inf+HDR (clamp 16.0) sanitizer pass eklendi."
+    },
+    {
+      "id": "stargate-ship-wars-muse",
+      "title": "Stargate Orbital Space Battle (Muse Ember 1.1)",
+      "path": "/stargate-ship-wars-muse/",
+      "status": "ready",
+      "provider": "opencode",
+      "model": "opencode/muse-ember-1.1-free",
+      "effort": "max",
+      "durationMinutes": 39.3,
+      "tokens": {
+        "input": 128691,
+        "cacheRead": 3689236,
+        "output": 86053,
+        "total": 3903980
+      },
+      "costUsd": 1.08,
+      "sceneLengthSec": 90,
+      "shots": 9,
+      "createdAt": "2026-12-12",
+      "notes": "86 KB tek dosya, 90 sn / 9 çekim, 15+ headless Chromium görsel inceleme & 3 iterasyonla sıfır shader/konsol hatası. ?wallpaper=1 ve ?t=NN destekli."
+    },
+    {
+      "id": "stargate-ship-wars-gemini",
+      "title": "Stargate Orbital Space Battle (Gemini 4 Neon)",
+      "path": "/stargate-ship-wars-gemini/",
+      "status": "ready",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
+      "effort": "xhigh",
+      "durationMinutes": 21.8,
+      "tokens": {
+        "input": 226918,
+        "cacheRead": 3922492,
+        "output": 136978,
+        "total": 4286388
+      },
+      "costUsd": 3.32,
+      "sceneLengthSec": 90,
+      "shots": 9,
+      "createdAt": "2026-12-13",
+      "notes": "164 KB tek dosya, 90 sn / 9 çekim, 3x BC-304, 4x Ha'tak, 38 F-302 + 46 Death Glider, tüm 9 çekim headless Chromium'da görsel doğrulandı, 0 hata (strict isolation)."
+    }
+  ]
+}
