@@ -194,6 +194,27 @@
       "shots": 9,
       "createdAt": "2026-12-13",
       "notes": "164 KB tek dosya, 90 sn / 9 çekim, 3x BC-304, 4x Ha'tak, 38 F-302 + 46 Death Glider, tüm 9 çekim headless Chromium'da görsel doğrulandı, 0 hata (strict isolation)."
+    },
+    {
+      "id": "stargate-ship-wars-deepseek-opencode",
+      "title": "Stargate Orbital Space Battle (DeepSeek V4.1 Flash 1214 — OpenCode)",
+      "path": "/stargate-ship-wars-deepseek-opencode/",
+      "status": "ready",
+      "provider": "opencode",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "effort": "high",
+      "durationMinutes": 98.25,
+      "tokens": {
+        "input": 521926,
+        "cacheRead": 17497088,
+        "output": 187502,
+        "total": 18206516
+      },
+      "costUsd": 0.49,
+      "sceneLengthSec": 90,
+      "shots": 9,
+      "createdAt": "2026-12-17",
+      "notes": "101 KB tek dosya (2.541 satır), 90 sn / 9 çekim, 3x BC-304, 5x Ha'tak, 50 avcı, headless Chromium görsel doğrulama (near-camera culling & soft-edge beam fix), 0 konsol/runtime hatası (strict isolation)."
     }
   ]
 }
