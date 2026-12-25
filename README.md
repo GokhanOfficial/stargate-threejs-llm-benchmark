@@ -6,6 +6,28 @@ No build steps, no external textures, no external audio files — every geometry
 
 ---
 
+## The Same Moment, Eight Scenes
+
+| GPT-6.3 Astra (Codex) | Claude Opus 5.5 (fixed) |
+| --- | --- |
+| <a href="./stargate-ship-wars-codex/"><img src="docs/images/stargate-ship-wars-codex.webp" width="420" alt="Battlecruisers firing blue beams at gold-shielded Ha'tak ships high above a blue Earth, surrounded by dozens of small explosions"></a> | <a href="./stargate-ship-wars-claude-fixed/"><img src="docs/images/stargate-ship-wars-claude-fixed.webp" width="420" alt="Wide letterboxed view of a beam hitting a shielded Ha'tak above a cloud-covered Earth"></a> |
+
+| Gemini 4 Neon | Muse Ember 1.1 |
+| --- | --- |
+| <a href="./stargate-ship-wars-gemini/"><img src="docs/images/stargate-ship-wars-gemini.webp" width="420" alt="A battlecruiser seen from behind fires a beam at a row of Ha'tak ships over the curve of the Earth, with fighter trails all around"></a> | <a href="./stargate-ship-wars-muse/"><img src="docs/images/stargate-ship-wars-muse.webp" width="420" alt="Small ships and bright shield impacts in front of a large Earth with green continents, a gold ship in the foreground"></a> |
+
+| DeepSeek V4.1 Flash (Mistral) | DeepSeek V4.1 Flash 1214 (OpenCode) |
+| --- | --- |
+| <a href="./stargate-ship-wars-deepseek/"><img src="docs/images/stargate-ship-wars-deepseek.webp" width="420" alt="A group of Ha'tak ships in a strong golden glow, with the title Grand Panorama and a control bar"></a> | <a href="./stargate-ship-wars-deepseek-opencode/"><img src="docs/images/stargate-ship-wars-deepseek-opencode.webp" width="420" alt="Ha'tak ships and battlecruisers exchange fire above the glowing edge of the Earth, with the title Full Fleet Panorama"></a> |
+
+| GLM-5.4 (fixed by GLM 5.3 Flash) | GPT-6.3 Astra (Pi), 48 s prototype |
+| --- | --- |
+| <a href="./stargate-ship-wars-glm-fixed/"><img src="docs/images/stargate-ship-wars-glm-fixed.webp" width="420" alt="Ha'tak ships and a dark battlecruiser in deep space without a planet in view, with a control bar below"></a> | <a href="./stargate-ship-wars/"><img src="docs/images/stargate-ship-wars.webp" width="420" alt="View over the hull of a battlecruiser towards a pyramid-shaped Ha'tak inside a hexagonal golden shield"></a> |
+
+Real frames from the running scenes: shot 5 of 9, the panorama of the whole battle, 1.5 seconds in (the prototype has its own shot list). They were captured with a software renderer at 960×540, so a real graphics card shows more detail and smoother glow. Select a picture to open its folder.
+
+---
+
 ## Benchmark Results & Official API Cost Comparison
 
 > All costs are calculated using **official standard API pricing** (including cache read/write rates where applicable) based on actual session token logs, even when a model was accessed via a free or promotional tier.
